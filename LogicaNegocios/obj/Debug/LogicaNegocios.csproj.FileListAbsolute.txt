@@ -1,0 +1,11 @@
+C:\Users\bruno\OneDrive\Escritorio\Tienda\LogicaNegocios\bin\Debug\LogicaNegocios.dll
+C:\Users\bruno\OneDrive\Escritorio\Tienda\LogicaNegocios\bin\Debug\LogicaNegocios.pdb
+C:\Users\bruno\OneDrive\Escritorio\Tienda\LogicaNegocios\bin\Debug\ClassLibrary1.dll
+C:\Users\bruno\OneDrive\Escritorio\Tienda\LogicaNegocios\bin\Debug\ClassLibrary1.pdb
+C:\Users\bruno\OneDrive\Escritorio\Tienda\LogicaNegocios\obj\Debug\LogicaNegocios.csproj.AssemblyReference.cache
+C:\Users\bruno\OneDrive\Escritorio\Tienda\LogicaNegocios\obj\Debug\LogicaNegocios.csproj.CoreCompileInputs.cache
+C:\Users\bruno\OneDrive\Escritorio\Tienda\LogicaNegocios\obj\Debug\LogicaNegocios.csproj.CopyComplete
+C:\Users\bruno\OneDrive\Escritorio\Tienda\LogicaNegocios\obj\Debug\LogicaNegocios.dll
+C:\Users\bruno\OneDrive\Escritorio\Tienda\LogicaNegocios\obj\Debug\LogicaNegocios.pdb
+C:\Users\bruno\OneDrive\Escritorio\Tienda\LogicaNegocios\bin\Debug\Entidades.dll
+C:\Users\bruno\OneDrive\Escritorio\Tienda\LogicaNegocios\bin\Debug\Entidades.pdb
